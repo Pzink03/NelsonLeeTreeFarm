@@ -44,7 +44,7 @@ export default function GoogleCalendar() {
         {/* Desktop Monthly Calendar */}
         <div className="overflow-x-auto rounded-2xl bg-white shadow-lg sm:hidden">
           <iframe
-            src={mobileUrl}
+            src={desktopUrl}
             className="h-[600px] w-full min-w-[500px] border-0"
             title="Nelson Lee Tree Farm Upcoming Events"
           />
